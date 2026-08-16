@@ -1,5 +1,7 @@
 # dsh-opencode-usage
 
+[English](README.en.md) | 简体中文
+
 DSH 侧边栏 opencode 用量条（纯视觉，无交互逻辑）。
 
 ![preview](docs/preview.png)
