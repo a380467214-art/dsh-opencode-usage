@@ -1,0 +1,7 @@
+# dsh-opencode-usage bundle patch: inserts the opencode usage-bar plugin row
+# into the web profile roster. The node half (exports ".") serves /api/opencode-usage;
+# the `dsh.client` declaration in package.json loads the browser half (exports
+# "./client") which renders the red usage bar in the sidebar.
+- insert:
+    - id: opencode-usage
+      name: 'dsh-opencode-usage'
